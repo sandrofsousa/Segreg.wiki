@@ -1,3 +1,5 @@
+# Using the Segreg plugin
+
 Welcome to the Segreg wiki!
 
 This short tutorial will conduct new users on how to use the plugin for the first time.
