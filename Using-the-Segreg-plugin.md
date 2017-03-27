@@ -4,7 +4,7 @@ This short tutorial will conduct new users on how to use the plugin for the firs
 
 **Before installing**, make sure you have allowed experimental plugins in QGIS settings, this can be done by clicking on `Show also experimental plugins` on the following path:  
 ```
-Plugins → Manage and install plugins → Settings`
+Plugins → Manage and install plugins → Settings
 ```
 After installed, the plugin will be available at **Vector menu**.
 
