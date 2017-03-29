@@ -1,6 +1,8 @@
-# Using the Segreg plugin
+# Using the Segreg plugin <img src="http://i.imgur.com/L5ZLfYJ.png" height="50">  
 
 Welcome to the Segreg wiki!
+***
+
 
 This short tutorial is intended to help users using the plugin for the first time.
 
@@ -95,7 +97,7 @@ The shape of the matrix is based on the number of groups, e.g.: 3 groups will re
 ### Additional info
 Report bugs to https://github.com/sandrofsousa/Segreg/issues
 
-Make sure to be running always the latest version, you can download the latest stable version directly from QGIS. For new features and beta versions `Fork` the Github repository or download the zip file and add it manually to your local plugin's path. Contributions are also welcome!
+Make sure to be running always the latest version, you can download the latest stable version directly from QGIS. For new features and beta versions `Fork` the [Github](https://github.com/sandrofsousa/Segreg) repository or download the zip file and add it manually to your local plugin's path. Contributions are also welcome!
 
 ***Disclaimer**: This plugin is experimental and can be unstable, the results are not guaranteed.*
 
