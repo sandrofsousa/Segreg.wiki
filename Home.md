@@ -20,7 +20,7 @@ After importing a valid shapefile (with a projected CRS), select the attributes 
 <img src="http://i.imgur.com/1DpByMU.png" height="700">  
 Select the attributes and confirm before moving to the next tab, it will only be available after conforming the groups. A message in **QGIS canvas** will be displayed informing that the groups were selected with success.
 
-<img src="http://i.imgur.com/Udw8n7B.png" height="35">  
+<img src="http://i.imgur.com/Udw8n7B.png" height="30">  
 
 
 ### Step 2. Compute population intensity - Optional
@@ -33,7 +33,7 @@ In case a non-spatial version is desired, just ignore this step (leaving it empt
 
 A message **QGIS canvas** will be prompted showing the shape of the matrix and success for computing the population intensity. The shape means the number of lines and columns of your data, for instance (460, 3) in the following picture.
 
-<img src="http://i.imgur.com/jWoaKGW.png" height="35">
+<img src="http://i.imgur.com/jWoaKGW.png" height="30">
 
 
 ### Step 3. Select Measures
@@ -61,7 +61,7 @@ Differently from the CSV files, the new layer is created on the memory only, so 
 
 The content of the layer is the same from the CSV file, it can be checked by selecting `Open Attribute Table` on QGIS.
 
-<img src="http://i.imgur.com/KX7OKaA.png" height="550">
+<img src="http://i.imgur.com/KX7OKaA.png" height="400">
 
 
 ### Output file with results (csv)
@@ -73,7 +73,7 @@ The output is compounded of two files, one containing the local results and a se
 - entropy: Entropy index for each locality
 - indexh:  H Index for each locality
 
-<img src="http://i.imgur.com/4sdxFEY.png" height="300">  
+<img src="http://i.imgur.com/4sdxFEY.png" height="275">  
 
 
 **Global results** will be displayed on a similar way (according to what was selected for compute), but with each measure as a single value in the following layout:  
