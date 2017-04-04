@@ -87,7 +87,7 @@ For Isolation/Exposure, results are displayed as a matrix with all groups combin
 0, 1 = exposure index of group 0 to 1
 ```
 
-The shape of the matrix is based on the number of groups, e.g.: 3 groups will result in a matrix of 3 x 3 values as in the previous picture:
+The shape of the matrix is based on the number of groups, for instance 3 groups will result in a matrix of 3 x 3 values as in the previous picture:
 ```
 [ [G0,G0    G0,G1    G0,G2]
   [G1,G0    G1,G1    G1,G2]
