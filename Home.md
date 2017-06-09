@@ -1,10 +1,14 @@
 # Using the Segreg plugin <img src="http://i.imgur.com/L5ZLfYJ.png" height="50">  
 
 Welcome to the Segreg wiki!
+
+**Important:** It is highly recommended to check the change log for new versions, it may contain important bug fixes and improvements. If so, please update the plugin on QGIS Plugin Manager and make sure to always use the latest version: https://github.com/sandrofsousa/Segreg/releases
+
+
 ***
 
 
-This short tutorial is intended to help users using the plugin for the first time.
+By the end of this short tutorial you will be ready to use the plugin and explore its measures.
 
 **Before installing**, make sure you have allowed experimental plugins in QGIS settings, this can be done by clicking on `Show also experimental plugins` on the following path:  
 ```
@@ -26,7 +30,7 @@ Select the attributes and confirm before moving to the next tab, it will only be
 
 
 ### Step 2. Compute population intensity - Optional
-Run the population intensity for a spatial version of the results. Select the weight method and bandwidth in meters for neighborhood weighting. This process computes a distance matrix, so this can take a while dependending on the number of tracts in your data. **For a shapefile containing 30k tracts it usually takes 90 seconds.**  
+Run the population intensity for a spatial version of the results. Select the weight method and bandwidth in meters for neighborhood weighting. This process computes a distance matrix, so this can take a while dependending on the number of tracts in your data. **For a shapefile containing 30k tracts it usually takes 2 minutes.**  
 
 If the population intensity is computed (clicking on `Run intensity`), these results will automatically be used as input for calculating the measures.
 In case a non-spatial version is desired, just ignore this step (leaving it empty) and go to the next tab.
